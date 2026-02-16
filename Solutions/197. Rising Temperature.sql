@@ -1,6 +1,6 @@
 /*
 first you should read this arricle if you don't know DATEDIFF
-[link](https://learn.microsoft.com/en-us/sql/t-sql/functions/datediff-transact-sql?view=sql-server-ver17)
+https://learn.microsoft.com/en-us/sql/t-sql/functions/datediff-transact-sql?view=sql-server-ver17
 
 */
 
