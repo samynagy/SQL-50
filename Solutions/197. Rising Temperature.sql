@@ -1,5 +1,5 @@
 /*
-first you should read this arricle if you don't know DATEDIFF
+first you should read this article if you don't know DATEDIFF
 https://learn.microsoft.com/en-us/sql/t-sql/functions/datediff-transact-sql?view=sql-server-ver17
 
 */
