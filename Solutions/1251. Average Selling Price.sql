@@ -1,6 +1,19 @@
 /* Write your T-SQL query statement below */
 
+SELECT 
+    P.product_id  ,
+    CASE 
+    WHEN SUM(units)>0
+    THEN 
+    CAST(coalesce(SUM (price*units*1.00) / SUM(units),0) AS DECIMAL(10 ,2))
+    ELSE 0
+    END AS average_price
+from Prices P left join UnitsSold U 
+    on (P.product_id = U.product_id AND P.start_date <= U.purchase_date AND U.purchase_date <= P.end_date)
+Group By P.product_id;  
 
+=============================================
+   
 select n.product_id , 
    coalesce( CAST(
         SUM(coalesce(n.total,0)) *1.0
